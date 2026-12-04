@@ -1,0 +1,59 @@
+{
+  "source": "https://data.mendeley.com/datasets/574v66hf2v/1",
+  "source_version": "1",
+  "source_license": "CC BY 4.0",
+  "access_timestamp_utc": "2026-12-04T04:19:55.859423+00:00",
+  "file_name": "PRDECT-ID Dataset.csv",
+  "sha256": "1dfdde6bb169ad57aab4211ecf45a75a4111b774ab43932f6d39c349bfd92bde",
+  "file_size_bytes": 1262177,
+  "encoding": "utf-8-sig",
+  "review_rows_original": 5400,
+  "full_row_duplicates": 7,
+  "invalid_rows_excluded": 0,
+  "valid_review_rows": 5400,
+  "unique_product_snapshots": 1356,
+  "n_categories_observed": 29,
+  "missing_by_column": {
+    "Category": 0,
+    "Product Name": 0,
+    "Location": 0,
+    "Price": 0,
+    "Overall Rating": 0,
+    "Number Sold": 0,
+    "Total Review": 0,
+    "Customer Rating": 0,
+    "Customer Review": 0,
+    "Sentiment": 0,
+    "Emotion": 0
+  },
+  "NOTE": "Unit produk merupakan proksi snapshot berdasar 7 kolom, bukan identitas penjual atau ID produk permanen. Tidak ada kolom diskon.",
+  "n_train": 813,
+  "n_val": 275,
+  "n_test": 268,
+  "n_product_model": 1356,
+  "best_alpha": 10,
+  "metrics": [
+    {
+      "model": "Dummy_median",
+      "n_test": 268,
+      "MAE": 6125.29104477612,
+      "RMSE": 14698.020562611662,
+      "R2": -0.08736855813105726,
+      "MedAE": 2353.0
+    },
+    {
+      "model": "Ridge_log_target",
+      "n_test": 268,
+      "MAE": 5236.791440769955,
+      "RMSE": 13272.164863118436,
+      "R2": 0.11336962597759892,
+      "MedAE": 1663.2362484245566
+    }
+  ],
+  "bootstrap_MAE_95CI": [
+    4004.475379004142,
+    6980.385150561955
+  ],
+  "n_groups_total": 1314,
+  "no_group_leakage": true
+}
