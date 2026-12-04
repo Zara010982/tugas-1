@@ -1,0 +1,3 @@
+variable,Q1,Q3,IQR,lower_fence,upper_fence,n_flagged
+Price,20000.0,150000.0,130000.0,0,345000.0,678
+Number Sold,1630.0,9707.0,8077.0,0,21822.5,532

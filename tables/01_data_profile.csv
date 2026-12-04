@@ -1,0 +1,12 @@
+column,dtype_before,n_missing,n_unique
+Category,str,0,29
+Product Name,str,0,1308
+Location,str,0,61
+Price,int64,0,555
+Overall Rating,float64,0,10
+Number Sold,int64,0,1043
+Total Review,int64,0,958
+Customer Rating,int64,0,5
+Customer Review,str,0,5305
+Sentiment,str,0,2
+Emotion,str,0,5

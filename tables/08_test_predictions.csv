@@ -1,0 +1,269 @@
+Category,Product Name,Location,Price,Overall Rating,Number Sold,pred_baseline,pred_ridge,abs_error_ridge
+Computers and Laptops,Kabel Power Adaptor Charger Laptop 3 Lubang,Jakarta Pusat,25000,4.9,2122,3106.5,7769.087134074969,5647.087134074969
+Computers and Laptops,"kipas laptop cooling pad Ace cooling ergostand 15,6inch 1 fan",Jakarta Utara,80000,4.8,3982,3106.5,4467.263869636261,485.263869636261
+Computers and Laptops,Cooler Master Notepal CMC3 Silent Fan Laptop Cooling Pad,Jakarta Barat,112000,4.9,5988,3106.5,4279.075359776465,1708.9246402235349
+Computers and Laptops,"cooling pad laptop tahan 24 jam 6.000 Rpm angin TOPAN - Gambar no 1, Bening",Kota Surabaya,385000,5.0,2716,3106.5,2867.3749036864365,151.37490368643648
+Computers and Laptops,MacBook Skin Keyboard Protector TRANSPARANT BENING - A2141 A2289,Jakarta Utara,15000,4.9,690,3106.5,9519.048157324469,8829.048157324469
+Computers and Laptops,Logitech MK275 Wireless Keyboard Mouse Combo,Jakarta Timur,200000,4.9,3225,3106.5,3397.751379639985,172.75137963998486
+Computers and Laptops,Laptop Stand Holder Lipat Adjustable Anti Slip Portable Untuk Laptop,Kab. Tangerang,69900,4.3,5108,3106.5,2993.6617391253376,2114.3382608746624
+Computers and Laptops,Logitech G304 Lightspeed Mouse Gaming Wireless Sensor 12K DPI - Hitam,Jakarta Timur,699000,5.0,8059,3106.5,2261.7603966738516,5797.239603326148
+Computers and Laptops,Rexus Mouse Wireless Gaming Avenger 110 - Perak,Jakarta Pusat,89000,4.8,2281,3106.5,4281.800936292086,2000.8009362920857
+Computers and Laptops,KUKE KLS-808 Meja Lipat Laptop /Meja laptop lipat/Oxy Folding Table - Hitam,Jakarta Barat,129999,4.8,4330,3106.5,3682.79462217332,647.20537782668
+Computers and Laptops,RAM KINGSTON HYPERX FURY DDR4 8GB 2666MHz 21300 GAMING RAM PC DDR4 8GB,Jakarta Selatan,425000,4.9,5145,3106.5,2517.523500501969,2627.476499498031
+Computers and Laptops,Razer Hammerhead Pro V4,Jakarta Barat,975000,4.9,5909,3106.5,1809.2888955133212,4099.711104486679
+Computers and Laptops,MOUSEPAD GAMING FANTECH FIREFLY MPR800s RGB,Jakarta Barat,399000,5.0,3941,3106.5,2826.9227224205615,1114.0772775794385
+Computers and Laptops,AIRO AIO24X 144Hz 1080P 24 Inch IPS Gaming Monitor - AIO24X,Jakarta Timur,2799000,4.9,933,3106.5,1189.2154753588056,256.21547535880563
+Computers and Laptops,Laptop Stand Holder Lipat Adjustable Anti Slip Portable Untuk Laptop,Kab. Tangerang,17999,4.3,5089,3106.5,5135.256464702586,46.25646470258562
+Computers and Laptops,[FS] Logitech B170 Mouse Wireless - Black,Jakarta Timur,159000,4.9,2211,3106.5,3722.3859314552333,1511.3859314552333
+Computers and Laptops,Memory Card 128GB CLASS 10 100Mbps MicroSD Kartu Memori card,Jakarta Selatan,78000,4.7,1053,3106.5,4120.843043334464,3067.843043334464
+Computers and Laptops,Laptop HP 14 Intel Celeron N4020 4GB 128GB W10 14.0 HD FREE OFFICE - Biru,Jakarta Utara,5399000,4.7,75,3106.5,763.421855286697,688.421855286697
+Toys and Hobbies,"500 butir bola gotri 8mm ketapel bola besi - 8mm, 500 butir",Kab. Tegal,50000,4.9,550,3106.5,2074.23996442156,1524.2399644215602
+Toys and Hobbies,Gangsing Beyblade Tornado Burst StormGyro Besi - Bayblade Gasing Metal - Green Forest,Jakarta Pusat,35000,4.8,2547,3106.5,2182.9555483932836,364.0444516067164
+Toys and Hobbies,The Werewolf Game / Mafia Game (TWG) - White Edition,Jakarta Barat,75000,4.9,2681,3106.5,1765.2290269479706,915.7709730520294
+Toys and Hobbies,Kartu Remi Import Monarch Theory11 (Playing Cards),Jakarta Barat,179000,5.0,918,3106.5,1367.4835037651922,449.48350376519215
+Toys and Hobbies,Fidget Pop It Toy Murah Rainbow Mainan Anak Penghilang Stress Tiktok - ICECONE Pastel,Jakarta Timur,17500,4.8,17600,3106.5,2876.0210498308998,14723.978950169101
+Toys and Hobbies,Permainan Stako Kayu 54 Balok dengan 4 Dadu,Kota Tangerang,35000,4.6,1353,3106.5,1820.3968511549685,467.39685115496854
+Toys and Hobbies,Happy Truck Frictions PEMADAM - Mainan Mobilan Anak - Mobil Mobilan,Kab. Tangerang,50000,4.8,865,3106.5,1894.1723684184285,1029.1723684184285
+Toys and Hobbies,sale promo hot wheels curah/murah/mobil hotwheel/terbaru - 52 chevy,Jakarta Utara,20000,4.6,1964,3106.5,2274.3312882316472,310.33128823164725
+Toys and Hobbies,Laba Laba Mainan Dekorasi Halloween Spider Toys Murah Grosir Prank Toy - besar isi 1,Jakarta Barat,25000,4.7,242,3106.5,2278.9736830925385,2036.9736830925385
+Toys and Hobbies,Pokemon GX / V Random - Kartu Pokemon TCG Indonesia - GX TD atau V TD,Kota Depok,6200,4.9,2552,3106.5,4758.305570721414,2206.3055707214144
+Toys and Hobbies,MAINAN MONTESSORI MONTESORI BUSY JAR BUSYJAR EDUKASI ANAK BAYI BALITA,Kota Bekasi,79900,5.0,2409,3106.5,1884.9804506417254,524.0195493582746
+Toys and Hobbies,rak hotwheels isi 20 akrilik/acrylic - Hitam,Jakarta Barat,125000,4.9,689,3106.5,1440.551218892387,751.5512188923869
+Toys and Hobbies,sale promo hot wheels curah/murah/mobil hotwheel/terbaru - 52 chevy,Jakarta Utara,20000,4.6,1974,3106.5,2274.3312882316472,300.33128823164725
+Food and Drink,ABC Sarden Saus Extra Pedas 155 g - Buy 3 Get 1 pcs Free,Kab. Tangerang,31500,4.9,4318,3106.5,6568.368825787295,2250.3688257872946
+Food and Drink,Realfood Royal Wellness Minuman Sarang Burung Walet + Immune Booster,Jakarta Barat,1500000,5.0,3739,3106.5,1547.0370309497648,2191.962969050235
+Food and Drink,Pie Susu Dhian Bali,Jakarta Barat,30000,4.9,16800,3106.5,6697.0636133748585,10102.93638662514
+Food and Drink,Don Bakershop Premium Choux - Box of 4,Jakarta Timur,67000,4.9,1645,3106.5,4865.217664542038,3220.2176645420377
+Food and Drink,Brownies Panggang PREMIUM,Kota Bekasi,39000,4.9,7940,3106.5,6033.498354598546,1906.501645401454
+Food and Drink,TUKU - TUKUCUR Kopi Susu Tetangga 1 Liter - Normal,Jakarta Selatan,85000,5.0,86600,3106.5,4846.491204815831,81753.50879518417
+Food and Drink,ayam ungkep jakarta-ayam ungkep bumbu kuning-ayam ungkep laos - paha 5 dada 5,Kota Depok,95000,5.0,6354,3106.5,4636.767275537527,1717.232724462473
+Food and Drink,gepuk karwati ayam (oleh-oleh food) makanan khas - Original,Kab. Cianjur,16000,4.8,19800,3106.5,7852.861140647967,11947.138859352033
+Food and Drink,Sambal Bu Rudy Surabaya - BAWANG,Jakarta Barat,30000,4.9,14400,3106.5,6697.0636133748585,7702.9363866251415
+Food and Drink,Roasted Bean Premium Arabica Washed Tuang Coffee 250gr - Biji Kopi,Jakarta Selatan,95000,4.9,3596,3106.5,4234.350389565112,638.350389565112
+Food and Drink,Korean Sweet Potato Bread - Classic Cheese Roti Ubi Carlino Bakes,Jakarta Pusat,90000,4.8,7151,3106.5,3950.908351153007,3200.091648846993
+Food and Drink,bakso aci/boci/boci sakura/boci dower,Kota Bandung,5400,4.7,56300,3106.5,11045.47552124695,45254.524478753054
+Food and Drink,PRONAS Paket Luncheon A Free Canister,Kota Bekasi,81400,4.9,2112,3106.5,4502.715513746414,2390.715513746414
+Food and Drink,Extra Virgin Coconut Oil VCO 500ml - Minyak Kelapa Murni 100%,Jakarta Barat,70000,5.0,10100,3106.5,5235.567220725422,4864.432779274578
+Food and Drink,Multi Pack Sembako,Kota Palembang,30000,4.9,11300,3106.5,6697.0636133748585,4602.9363866251415
+Office & Stationery,Correction Tape / Pita Koreksi Joyko CT-522,Jakarta Utara,5640,4.9,11100,3106.5,10917.825243561561,182.17475643843864
+Office & Stationery,Isi Ulang Tinta Permanent / Refill Ink Spidol Snowman Permanen Marking - Hitam,Jakarta Barat,8150,4.9,17400,3106.5,9431.13196632996,7968.86803367004
+Office & Stationery,Scissors / Gunting Joyko SC-838 - SC-828,Jakarta Utara,5800,4.9,6717,3106.5,10797.060833345424,4080.060833345424
+Office & Stationery,Pulpen Gel Ink 0.5Mm Alat Tulis Perlengkapan Sekolah Pena Gel Standart - Isi Tinta Hitam,Jakarta Selatan,176,4.8,10700,3106.5,39496.94490316536,28796.944903165357
+Office & Stationery,"Double tape 3M VHB 24mm x 4,5mtr - Lem 3M - Double tape 3m - 24mm X4,5mtr",Jakarta Barat,35000,4.9,5008,3106.5,5282.845701488978,274.8457014889782
+Office & Stationery,Kertas HVS Paper One A4 - 80 gr,Jakarta Selatan,41800,5.0,8205,3106.5,5390.48681834449,2814.5131816555104
+Office & Stationery,Kalkulator Citizen SDC 868L 12 Digit 2 Power,Jakarta Utara,38500,4.9,1003,3106.5,5086.340766455814,4083.3407664558144
+Office & Stationery,Kalkulator Citizen CT-512 - Kalkulator Ukuran Sedang 12 Digit,Jakarta Barat,21900,4.9,590,3106.5,6365.752407357286,5775.752407357286
+Automotive,BASEUS C1 MINI CAR VACUUM CLEANER PORTABLE PENGHISAP DEBU LAPTOP/MEJA - Hitam,Jakarta Utara,1069000,4.9,1790,3106.5,1490.1594198763144,299.84058012368564
+Automotive,BASEUS CAR WAX LAZY MANUAL WAXING PERAWATAN MOBIL CUCI MOBIL - Hitam,Jakarta Utara,299000,4.7,1396,3106.5,2062.9826879397897,666.9826879397897
+Automotive,SEPASANG Lampu Tembak Sorot 6 Mata LED Spion Motor 6 Watt 12Volt,Jakarta Barat,37500,4.7,571,3106.5,4711.35437001484,4140.35437001484
+Automotive,Orios LED H6/M5 DC 6000K Lampu Motor,Jakarta Pusat,16200,4.8,1400,3106.5,7203.45111444768,5803.45111444768
+Automotive,Lampu LED Motor H6 Hi-Lo 8W+8W AC DC AYOTO M2B BEBEK DAN MATIC - Putih/Putih,Jakarta Barat,30600,4.9,20400,3106.5,6125.2174518225975,14274.782548177402
+Automotive,Hazecool AC Cleaner - Pembersih AC SPLIT & AC MOBIL,Jakarta Barat,50000,4.8,15300,3106.5,4601.321748079832,10698.678251920168
+Automotive,Cover Motor Urban Sarung Motor Matic Bebek Vario Mio Beat Supra Scoopy - Biru Muda,Kota Depok,65000,4.9,16300,3106.5,4539.335626030753,11760.664373969248
+Automotive,isi 6 PCS Kain Lap Chamois Kanebo JUMBO Besar Berserat 43x32CM 6 PCS,Kota Depok,45000,4.9,12300,3106.5,5254.228513153547,7045.771486846453
+Automotive,"Rat Repellent Spray (Pengusir Tikus, Pembasmi tikus Ampuh) - 250ml",Jakarta Timur,79900,4.8,11000,3106.5,3818.6734384006295,7181.3265615993705
+Automotive,Masker 3 ply Hitam Full Black Orlee Medis 3ply Earloop Kemenkes 50 - Hitam,Kota Depok,16000,4.9,64100,3106.5,7927.037568029804,56172.9624319702
+Automotive,"carburator cleaner atau pembersih karbu dan injeksi,RONEVE isi 500ml",Kab.�Bekasi,17000,4.9,2431,3106.5,7738.210633066329,5307.210633066329
+Automotive,HARGA TERMURAH BAN MAXXIS EXTRAMAXX 90/90-14 M6234 TUBELESS,Jakarta Barat,235000,5.0,5915,3106.5,2981.3601429711243,2933.6398570288757
+Automotive,Case sarung kunci smart key Cover Honda CIVIC HRV JAZZ CITY ACCORD CRV - Black Grape,Jakarta Barat,169000,4.9,280,3106.5,3104.102855954141,2824.102855954141
+Automotive,"Parfum Mobil, Vania Coffee, Aroma Kopi, Parfum Gantung, bukan bali - black gold",Jakarta Barat,30000,4.9,4016,3106.5,6173.647111397938,2157.647111397938
+Animal Care,Spray Penghilang Bau Kencing Kucing Anjing - Aroma Lavender,Jakarta Utara,55000,4.9,2217,3106.5,4877.247589106673,2660.2475891066733
+Animal Care,Repack Ori Cat Food Oricat 1kg 1 kg Mirip Jio Bolt Maxi Cat Tasty,Kota Depok,18900,5.0,13400,3106.5,8167.588528419736,5232.411471580264
+Animal Care,Obat Kucing CAT and FIT X1 Ultimate Untuk Kutu Jamur Scabies Cacing,Jakarta Timur,100000,4.9,1867,3106.5,3845.1021898541285,1978.1021898541285
+Animal Care,Spray Obat Kulit Scabies Demodex Jamur Kutu Anjing Kucing Hewan 100ml - Spray 60ml,Jakarta Barat,75000,4.8,7894,3106.5,3937.060282760957,3956.939717239043
+Body Care,Twinpack Instance Hand Sanitizer Alcohol 75% 500 ml,Kota Tangerang,128600,4.9,2501,3106.5,5250.191368434476,2749.1913684344763
+Party Supplies and Craft,BALON FOIL BANDO KARAKTER MIX BANDO ANAK MOTIF HEWAN HEADBAND ANIMAL 1 - S026,Jakarta Utara,1498,4.9,13600,3106.5,15187.203655210968,1587.2036552109676
+Party Supplies and Craft,"PAPER TRAY TATAKAN MAKAN KERTAS / PIRING KERTAS UNTUK RESTORAN CAFE - Cokelat, 12x12 cm",Jakarta Barat,349,5.0,40300,3106.5,29656.466098584096,10643.533901415904
+Party Supplies and Craft,Bubble Wrap Packing Tambahan,Kab. Tangerang,2000,4.7,1821,3106.5,11291.340874749967,9470.340874749967
+Party Supplies and Craft,Deli Paper Craft / Origami 400 Lembar 2 Warna Dengan Box 7481X - 150x150mm 100L,Kab. Tangerang,27000,4.8,430,3106.5,4392.471280321743,3962.4712803217426
+Party Supplies and Craft,"168 pcs - pensil warna, alat tulis set crayon, coloring set, colouring - Biru",Kota Tangerang,99000,4.8,912,3106.5,2619.780550161792,1707.7805501617918
+Party Supplies and Craft,Balon Latex / Balon Metalik / Metalic Balloon Chrome 12inch - Lylac,Jakarta Utara,990,4.9,16100,3106.5,17904.027989685565,1804.0279896855645
+Party Supplies and Craft,Plastik Mika Kaku Bening (PET) Meteran - 0.3mm.,Jakarta Barat,8400,4.9,17200,3106.5,7652.4052012282655,9547.594798771734
+Carpentry,Sticker Wallpaper Dinding 3d Foam Bata Putih dekorasiWallpaper Dinding - Putih,Kota Bekasi,3300,4.8,96600,3106.5,13121.192714523286,83478.80728547671
+Carpentry,Lem sepatu super kuat bening(transparant) 100ml Dyron,Kota Depok,33500,4.8,4507,3106.5,5220.651891688664,713.6518916886644
+Carpentry,4in1 Mineral Ion Shower Head|| Water Filter Ionizer for Healthy Life,Jakarta Barat,82215,4.9,7292,3106.5,4000.1503550017756,3291.8496449982244
+Carpentry,Angle Grinder / Mesin Gerinda Tangan Orion - HG-954,Kab. Tangerang,165000,4.9,5354,3106.5,3032.0818168507003,2321.9181831492997
+Carpentry,Over Steker Saklar On Off Stop Kontak Switch type318,Jakarta Utara,5850,4.7,10000,3106.5,9543.154887946104,456.8451120538957
+Carpentry,Kacamata Las Otomatis Kacamata Welding Glass Auto Dark Anti silau - Mono Glass,Jakarta Utara,43800,4.8,3343,3106.5,4692.655058314584,1349.6550583145836
+Other Products,Liquid A La Carte Cream Poundcake 100ML Liquid Ala Carte Alacar - 3MG,Kab. Tangerang,155000,4.9,435,3106.5,2541.4175499916964,2106.4175499916964
+Other Products,PACKING DUS + BUBBLE - TAMBAHAN DUS + BUBBLE,Kota Bogor,2000,4.8,45300,3106.5,13091.433495799403,32208.566504200597
+Other Products,terpal A12 korea ( IMPORT),Jakarta Barat,10000,4.8,53900,3106.5,6903.70198490636,46996.29801509364
+Other Products,[PAKET HEMAT] Tag Gun - Alat Tembak Pasang Label + REFILL 5000 Pcs (W) - 35mm,Jakarta Barat,39000,4.8,1859,3106.5,4018.0343847064732,2159.0343847064732
+Other Products,Coil Smok RPM 0.4 ohm Mesh Coil dan 0.6 OHM TRIPLE Authentic - 0.4,Jakarta Utara,27000,4.9,4041,3106.5,5092.826974523632,1051.826974523632
+Other Products,Kantong plastik HD tanpa plong 30x40 Isi 100 lembar/plastik packing - Merah,Jakarta Utara,23000,4.9,9510,3106.5,5428.1733810200685,4081.8266189799315
+Other Products,"Aluminium Miter T-Track for Router and Table Saw Jig - Silver, 10 cm",Kab. Tangerang,13500,4.9,45300,3106.5,6709.300542415972,38590.69945758403
+Other Products,Liquid A La Carte Cream Custard 3Mg6Mg 100ML Liquid Ala Carte Alacarte - 3MG,Kab. Tangerang,155000,4.9,2385,3106.5,2541.4175499916964,156.41754999169643
+Sport,Senter Kepala COB LED Rechargeable / HEADLAMP SOROT,Jakarta Pusat,19500,4.9,10000,3106.5,4118.250427796841,5881.749572203159
+Sport,Senter Kepala COB LED Rechargeable / HEADLAMP SOROT,Jakarta Pusat,18915,4.9,9170,3106.5,4168.443795913448,5001.556204086552
+Sport,Kacamata Renang Dewasa Speeds LX 5100 Mirrored Anti Fog UV + Earplug - Biru,Kota Depok,55000,4.7,900,3106.5,2273.63823466753,1373.63823466753
+Sport,XM-L T6 Senter Kepala 3 Lampu LED New Brand Headlamp XML,Jakarta Utara,53500,4.9,6367,3106.5,2756.57152770182,3610.42847229818
+Sport,PAKET Senter Kepala / LED Headlamp Cree XM-L T6 5000 Lumens,Jakarta Pusat,57999,4.8,7090,3106.5,2437.727041361718,4652.272958638282
+Sport,HEADLAMP COB RECHARGER SENTER KEPALA LED 2IN1 Senter Kepala Multifungs,Jakarta Utara,17700,4.9,9760,3106.5,4279.977378877762,5480.022621122238
+Sport,"Paket Komplit Sepatu Futsal Anak Lengkap Dengan Tas Dekker Kaoskaki - SEPATU SAJA, 35",Jakarta Barat,70000,4.7,1821,3106.5,2065.6414444808015,244.6414444808015
+Precious Metal,UBS Logam Mulia BT21 Tiger 0.25 Gr,Kota Surabaya,314600,5.0,674,3106.5,2292.6919466873214,1618.6919466873214
+Property,Panen telur - Oxihom Baskom Saringan Tirisan K1903 - Cokelat,Kota Depok,12900,5.0,532,3106.5,2915.321652142339,2383.321652142339
+Property,cover body mobil Ertiga xenia avanza,Kab. Tulungagung,299900,4.4,326,3106.5,483.15978262528273,157.15978262528273
+Tour and Travel,11 days ordinary dewasa Japan Rail JR Pass Shinkansen Jepang adult,Kota Tangerang Selatan,4439000,5.0,3014,3106.5,1125.0224406112816,1888.9775593887184
+Tour and Travel,16 days ordinary dewasa Japan Rail JR Pass Shinkansen Jepang adult,Kota Tangerang Selatan,4439000,5.0,3014,3106.5,1125.0224406112816,1888.9775593887184
+Tour and Travel,17 days ordinary dewasa Japan Rail JR Pass Shinkansen Jepang adult,Kota Tangerang Selatan,4439000,5.0,3014,3106.5,1125.0224406112816,1888.9775593887184
+Books,THE BOOK OF IKIGAI,Jakarta Selatan,69000,4.9,930,3106.5,854.0447665861317,75.95523341386831
+Books,Novel Keajaiban Toko Kelontong Namiya Malice Newcomer Keigo Higashino - The Newcomer,Jakarta Barat,74400,5.0,188,3106.5,907.6487801931539,719.6487801931539
+Books,Kapita Selekta Kedokteran Edisi 4 Revisi 2016 (Buku 1+ 2) Original,Jakarta Barat,185000,4.9,1137,3106.5,576.654942178708,560.345057821292
+Books,Buku Bisnis Terbaik dijual Online - Business is FUN! by Coach Yohanes,Jakarta Utara,345000,4.9,955,3106.5,449.8648304266611,505.1351695733389
+Books,Technical Analysis For Mega Profit (Hardcover) - Edianto Ong,Kab. Tangerang,225000,4.9,390,3106.5,533.3972707188082,143.39727071880816
+Books,The Alchemist 25th Anniversary: A Fable About Following Your Dream,Kab. Tangerang,160000,4.9,416,3106.5,610.9850184144243,194.9850184144243
+Books,Buku Gambar Arsitektur,Jakarta Timur,52000,4.9,2463,3106.5,955.8359484862103,1507.1640515137897
+Kitchen,[FREE BUBBLE] POMPA GALON AIR MINUM ELECTRIC WIRELESS,Jakarta Pusat,25000,4.8,11000,3106.5,5712.931235221651,5287.068764778349
+Kitchen,Wajan Kuali Penggorengan Alumunium No.10,Jakarta Barat,26000,4.6,3544,3106.5,4690.619440824939,1146.6194408249394
+Kitchen,Philips Air Fryer HD9252/90 - Kapasitas 0.8kg / 4.1L,Kab. Tangerang,2075000,5.0,1726,3106.5,1181.1216935429582,544.8783064570418
+Kitchen,GOHAPPY PISAU SET PASTEL TAJAM BEAUTIFUL COLOR - 2011 pisau pink,Jakarta Timur,130000,4.9,2062,3106.5,3247.1974030849437,1185.1974030849437
+Kitchen,SARUNG TANGAN PLASTIK isi 100pcs / 50 pasang,Jakarta Utara,5300,4.9,106400,3106.5,11592.393976757756,94807.60602324225
+Kitchen,Pisau Set 6 in 1 Stainless Ceramic Anti Lengket Pisau 1 Set isi 6,Jakarta Utara,55000,4.9,3041,3106.5,4571.929002525288,1530.9290025252876
+Kitchen,Dispenser Beras Tempat Wadah Penyimpanan Beras Rice Bucket E67/E79 - Biru-5kg,Kab. Tangerang,219000,4.9,3227,3106.5,2638.8255421254257,588.1744578745743
+Electronics,EMOJI ALARM CLOCK - Jam Weker Alarm Digital Lampu Tidur Unik Anak - Putih,Jakarta Barat,176000,4.9,199,3106.5,2386.748151606941,2187.748151606941
+Electronics,Kova Liko Kompor Listrik Mini Stove Moka Pot Seduh V60 Manual Brew - Hitam,Jakarta Barat,84900,4.8,2052,3106.5,2912.8380338522315,860.8380338522315
+Electronics,BARDI Smart LIGHT BULB RGB+WW 12W Wifi Wireless IoT - Home Automation,Jakarta Barat,199000,4.9,45400,3106.5,2272.9341720205994,43127.0658279794
+Electronics,Bardi Smart Home WIFI Window & Door Sensor - no hub required,Jakarta Barat,184000,4.9,7516,3106.5,2344.9129400269467,5171.087059973053
+Electronics,Power Supply 10A / 12V Adaptor CCTV CENTRAL,Jakarta Barat,74600,4.9,3981,3106.5,3358.078918852833,622.9210811471671
+Electronics,BESI KAKI KULKAS-RODA KULKAS-TATAKAN KULKAS DAN MESIN CUCI,Jakarta Timur,72500,4.8,2129,3106.5,3101.6422610014693,972.6422610014693
+Kids and Baby Fashion,"OVIKIDS - Jeans Anak Skinny 123/468/81012 Unisex (2-6/7Th) - Biru, 9",Kab. Bandung,40500,4.8,475,3106.5,1868.6158658091176,1393.6158658091176
+Kids and Baby Fashion,Tas Sekolah Anak SD Cewek/Cewe/Perempuan 2 in 1 - Positive Friend - Biru,Kab. Bandung,55000,4.8,1713,3106.5,1654.4000031533587,58.59999684664126
+Kids and Baby Fashion,"Celana pendek anak laki laki motif polo oshkosh umur 1 - 12 tahun - S, Random",Kab. Pemalang,15900,4.8,2938,3106.5,2710.5284977997703,227.47150220022968
+Kids and Baby Fashion,?YUKSHOPING? R115 Tas Anak TK Ransel kecil Karakter Backpack Motif - RILAKUMA,Kab. Tangerang,14050,4.8,6058,3106.5,2847.2279772853894,3210.7720227146106
+Muslim Fashion,Masker Hijab 3 ply | Masker Headloop Kain Polos Warna Pastel model Evo - Kubus,Kota Cimahi,15000,4.9,11200,3106.5,8222.78208805616,2977.2179119438406
+Muslim Fashion,Dua Jilbab Voal Umama Azara part 2,Kota Palembang,50000,4.9,5360,3106.5,5094.157493144813,265.8425068551869
+Muslim Fashion,Dua Jilbab Voal Umama Azara part 5,Kota Palembang,50000,4.9,5360,3106.5,5094.157493144813,265.8425068551869
+Muslim Fashion,Mukena Dewasa Parasit Polos Premium Traveling - Salem,Kota Tasikmalaya,90000,4.9,6537,3106.5,4032.205720374509,2504.794279625491
+Muslim Fashion,sejadah travel serut - Biru,Jakarta Pusat,16000,4.9,2364,3106.5,8014.428209575393,5650.428209575393
+Muslim Fashion,"SALMAN BAJU KOKO MUSLIM PRIA LENGAN PANJANG BAJU KOKO COWOK - Putih, L",Jakarta Barat,89000,4.5,1907,3106.5,2816.743897286895,909.7438972868949
+Muslim Fashion,Pashmina Sabyan Diamond Kerudung Jilbab Pasmina Panjang - PS G.Bottle,Kota Bogor,15500,4.8,5226,3106.5,7411.926037999651,2185.9260379996513
+Muslim Fashion,Jilbab Pashmina Plisket Diamond Hijab Pasmina Lipit ORI Murah Kekinian - Army,Kab. Sleman,65800,4.8,2265,3106.5,4170.7366918926655,1905.7366918926655
+Muslim Fashion,Bella Square Hijab Segiempat Part 4,Kota Bandung,13500,4.8,24500,3106.5,7830.520943843259,16669.479056156742
+Muslim Fashion,Bella Square Hijab Segiempat Part 6,Kota Bandung,13500,4.8,24500,3106.5,7830.520943843259,16669.479056156742
+Men's Fashion,"SWEATER POLOS PRIA HOODIE ZIPPER FLECEE TEBAL DISTRO POLOS - Abu-abu, XXL",Jakarta Barat,130000,4.6,425,3106.5,1518.6926356082358,1093.6926356082358
+Men's Fashion,MASKER KAIN MOUNT ISLAND ORIGAMI REPELLENT - Orange,Bandung,17500,4.9,4430,3106.5,4428.149899250164,1.8501007498362014
+Men's Fashion,EIGER FLECKEN LANDSCAPE WALLET - Black,Depok,99000,5.0,162,3106.5,2433.887226743165,2271.887226743165
+Men's Fashion,Navy Club Tas Ransel Laptop Backpack Up to 15.6 inch Anti Air - Hitam,Jakarta Utara,358000,5.0,1758,3106.5,1459.4732367023857,298.52676329761425
+Men's Fashion,Celana Pendek Surfing Boxer Pantai/ Celana Tidur Pria - RANDOM,Jakarta Selatan,14900,4.8,659,3106.5,4310.967889443475,3651.9678894434746
+Men's Fashion,"PIYAMA PRIA DEWASA IMPORT BAJU TIDUR COWOK KAOS SPANDEX SET CELANA - 2, L",Jakarta Utara,108888,5.0,106,3106.5,2343.4355294347315,2237.4355294347315
+Men's Fashion,"Baju Tidur Pria Lengan Pendek Piyama Pria Lengan Pendek Celana Pendek - STPR-326, L",Kota Tangerang Selatan,67900,4.8,786,3106.5,2358.17382771977,1572.17382771977
+Men's Fashion,"Baju Tidur Piyama SWAN Pria PP Katun - M, Biru Muda",Jakarta Utara,136900,4.9,850,3106.5,1953.7148768950435,1103.7148768950435
+Men's Fashion,Celana santai pendek pria bahan cotton combed 30s harga murah - ATR05,Kota Bekasi,27500,5.0,72,3106.5,4051.1663723836837,3979.1663723836837
+Women's Fashion,Masker strap / Tali Masker / Aksesoris masker Korea - type Banding - 3.Red,Kota Bekasi,15000,4.9,18000,3106.5,5633.977175865813,12366.022824134187
+Women's Fashion,"Nathalie Kaos Dalam Tanktop Wanita Camisol 1 PCS Color NTA 428 - Hitam, L",Jakarta Barat,34900,4.9,5575,3106.5,4026.795106851748,1548.2048931482518
+Women's Fashion,"PVN Kara Sepatu Sneakers Wanita Sport Shoes Candy Pink White Blue 372 - Candy, 38",Jakarta Pusat,499900,4.9,1674,3106.5,1396.5493633004733,277.45063669952674
+Women's Fashion,"PVN Kara Sepatu Sneakers Wanita Sport Shoes Candy Pink White Blue 372 - Candy, 39",Jakarta Pusat,499900,4.9,1674,3106.5,1396.5493633004733,277.45063669952674
+Women's Fashion,BA24 Dompet Pendek Wanita Original Baellery Stylish Wax Leather - red,Jakarta Barat,57000,4.9,2014,3106.5,3312.984444319468,1298.984444319468
+Women's Fashion,Daster Wanita Kekinian Adem - Warna Random,Kota Palembang,30500,4.6,15200,3106.5,3235.536124128463,11964.463875871537
+Movies and Music,Phantom Power Microphone 1 Channel 48V Supply for Condenser Microphone - Tanpa Kabel,Jakarta Selatan,92500,4.8,1156,3106.5,2422.2212905799124,1266.2212905799124
+Movies and Music,pad drum 10 inchi murah,Jakarta Pusat,59500,4.7,1275,3106.5,2636.374292589039,1361.3742925890392
+Movies and Music,Soundcard USB Mini 7.1 Channel / Sound Card USB 7.1 External - TANPA MERK,Jakarta Timur,16000,4.6,6574,3106.5,4059.3350829857054,2514.6649170142946
+Gaming,Charging Dock Stik PS3 - Charger Stand Dock Stick PS 3,Jakarta Barat,50000,4.8,703,3106.5,1413.5337483670392,710.5337483670392
+Gaming,Charging Dock Stik PS3 - Charger Stand Dock Stick PS 4,Jakarta Barat,50000,4.8,703,3106.5,1413.5337483670392,710.5337483670392
+Gaming,Tas Airfoam Pouch Dompet Case Travel Bag Nintendo Switch - Silver,Kota Bekasi,100000,4.8,591,3106.5,1072.768999950137,481.76899995013696
+Gaming,Photofast Dual Slot Converter Micro SD to Memory Stick Pro Duo Adapter,Kota Tangerang Selatan,25000,4.7,1122,3106.5,1700.744798450456,578.7447984504561
+Gaming,Gamepad Ipega 9087,Jakarta Barat,25000,4.8,416,3106.5,1862.4340991041609,1446.4340991041609
+Gaming,ps3 fat hdd 80gb cfw 4.75 full game terbaru + stik wireless,Jakarta Barat,950000,4.5,740,3106.5,333.0897035937121,406.9102964062879
+Gaming,Mika PCB plastik Stik OP PS4,Kabupaten Sukoharjo,2750,4.9,4844,3106.5,4906.572154255406,62.57215425540562
+Gaming,STICK PS USB LAPTOP GAMEPAD PC SINGLE HITAM R-ONE JOYSTICK - M-TECH,Kota Surabaya,39300,4.8,767,3106.5,1555.673237512608,788.673237512608
+Phones and Tablets,MILS Paperlike Matte Anti Gores iPad 8 10.2 Pro 11 Air 3 10.5 4 10.9 - iPad 10.9/11,Jakarta Utara,145000,4.9,1813,3106.5,3782.763207557777,1969.7632075577772
+Phones and Tablets,"Premium Quality Layar LCD iPhone 5 5G 5S & Touchscreen. Ori Original - Hitam, iPhone 8",Jakarta Selatan,189000,4.6,1708,3106.5,2592.5731984533545,884.5731984533545
+Phones and Tablets,"Premium Quality Layar LCD iPhone 5 5G 5S & Touchscreen. Ori Original - Hitam, iPhone 9",Jakarta Selatan,189000,4.6,1708,3106.5,2592.5731984533545,884.5731984533545
+Phones and Tablets,"Premium Quality Layar LCD iPhone 5 5G 5S & Touchscreen. Ori Original - Hitam, iPhone 11",Jakarta Selatan,189000,4.6,1708,3106.5,2592.5731984533545,884.5731984533545
+Phones and Tablets,Kabel Data Iphone Original Ori Cable Data Ip 6 6plus 7 7plus 8 8plus,Jakarta Barat,125000,4.8,13000,3106.5,3664.5216312452535,9335.478368754746
+Mother and Baby,Merries Pants Positive Skin L 32,Kota Bekasi,50800,5.0,5700,3106.5,5601.486952179403,98.51304782059742
+Mother and Baby,Merries Pants Positive Skin L 35,Kota Bekasi,50800,5.0,5700,3106.5,5601.486952179403,98.51304782059742
+Mother and Baby,Mama's Choice Baby Calming Tummy Oil 55 ml,Jakarta Timur,119000,5.0,1726,3106.5,3992.730435744516,2266.730435744516
+Mother and Baby,"CUIT Setelan Pendek Celana Pendek BLOCK COLOR - Merah, 12",Kab. Bandung,117000,4.9,2194,3106.5,3670.861132793648,1476.8611327936478
+Mother and Baby,"CUIT Setelan Pendek Celana Pendek BLOCK COLOR - Merah, 14",Kab. Bandung,117000,4.9,2194,3106.5,3670.861132793648,1476.8611327936478
+Mother and Baby,"CUIT Setelan Pendek Celana Pendek BLOCK COLOR - Merah, 15",Kab. Bandung,117000,4.9,2194,3106.5,3670.861132793648,1476.8611327936478
+Mother and Baby,"merries S , M , L , XL - L33",Kota Semarang,52500,5.0,7929,3106.5,5528.633416449271,2400.366583550729
+Camera,Ring Light 26cm + Tripod 2m - Lampu Makeup - Lampu Selfie - Lampu Vlog - Ringlight 26cm,Jakarta Barat,180000,4.8,11817,3106.5,1614.5796079487723,10202.420392051228
+Camera,Drone Kamera Drone Camera DRONES FPV Quadcopter Foldable HD 4K Altit,Jakarta Barat,295000,4.7,738,3106.5,1211.2544906777991,473.25449067779914
+Camera,"Frame Foto, Bingkai Foto, Pigura Foto A4 (21x30) Murah - Hijau",Kota Bogor,12950,4.8,28810,3106.5,4599.759276129219,24210.240723870782
+Camera,DJI OM 5 Athens Gray,Jakarta Utara,2449000,4.9,585,3106.5,625.5101079424811,40.51010794248111
+Camera,KNF Concept 4-In-1 Camera Lens Cleaning Pen Camera Lens Cleaning Kit,Jakarta Utara,175000,5.0,342,3106.5,1957.991555744151,1615.991555744151
+Camera,Cleaning kit Kamera / Pembersih kamera DSLR,Kota Bekasi,25000,4.8,386,3106.5,3540.926505676037,3154.926505676037
+Camera,SILICA GEL BLUE GRADE A ISI 100 SACHET,Kota Bogor,15000,4.8,8856,3106.5,4338.630987645829,4517.369012354171
+Camera,Smart Camera Wifi V380 HD720P Wireless Mini IP CCTV Phone Audio,Jakarta Selatan,158000,4.7,5343,3106.5,1552.89499773148,3790.10500226852
+Camera,Isi Refill Fujifilm Instax Mini Instant Color Film isi 21,Jakarta Pusat,160000,4.9,4190,3106.5,1852.9097233524133,2337.0902766475865
+Camera,Background Foto Hijau Polos / GREEN SCREEN Back Ground Drop Studio Spu,Kota Tangerang Selatan,22000,4.9,6639,3106.5,4079.699378916374,2559.300621083626
+Camera,Kids camera Kamera Mini anak / camera anak / camera kids X2 - Merah Muda,Jakarta Utara,100000,4.8,1613,3106.5,2039.968813292094,426.96881329209396
+Beauty,IKAT RAMBUT KOREA TOWEL RING SET ISI 40 PCS - All black,Jakarta Barat,7800,4.9,2221,3106.5,9722.366108658209,7501.366108658209
+Beauty,Jedai Jepit Rambut 5 Cm Ufa Thailand 2 warna 6 pcs - PAKET 16,Jakarta Barat,25000,4.9,5043,3106.5,6118.037496808329,1075.0374968083288
+Beauty,Jedai Jepit Rambut 5 Cm Ufa Thailand 2 warna 6 pcs - PAKET 20,Jakarta Barat,25000,4.9,5043,3106.5,6118.037496808329,1075.0374968083288
+Beauty,Madame Gie Madame Perfect Brow - Pensil alis - Godly Grey,Jakarta Barat,20000,4.8,12300,3106.5,6105.578147632749,6194.421852367251
+Beauty,2IN1 KUTEK HALAL KUTEK 2 TONE KUTEK KOREA - B23,Kota Tangerang,20000,4.9,6013,3106.5,6685.787560334939,672.7875603349394
+Beauty,MAKE OVER Trivia Eye Shadow 6 g - Eye Shadow Palette - Indian Summer,Kab. Serang,95000,5.0,3447,3106.5,3939.5571659524253,492.5571659524253
+Beauty,Garnier Men Complete Package Mask Pack of 15,Kota Tangerang Selatan,117500,4.9,4008,3106.5,3305.9660019682847,702.0339980317153
+Health,Masker Karet Medis 3ply All Black Onemed Box Isi 26,Jakarta Pusat,14000,4.9,7597,3106.5,10228.93748899819,2631.93748899819
+Health,Masker Karet Medis 3ply All Black Onemed Box Isi 30,Jakarta Pusat,14000,4.9,7597,3106.5,10228.93748899819,2631.93748899819
+Health,Imboost Kids Syrup Daya Tahan Tubuh - 120ml,Jakarta Timur,65604,4.9,12300,3106.5,5534.272976150327,6765.727023849673
+Health,Stella Parfum'ist Smart Matic Caffe Latte,Jakarta Selatan,111011,4.9,3691,3106.5,4489.585489815457,798.5854898154566
+Health,"FiveCare Duckbill Mask 3ply, Masker Five Care Duck Bill 3 Ply ORIGINAL - Abu-abu",Jakarta Timur,70000,4.9,2789,3106.5,5393.3404461850205,2604.3404461850205
+Health,Champs Multivitamin Pineapple Berhadiah AR Coloring Book (30 x 1Botol),Jakarta Timur,50188,4.8,645,3106.5,5622.118938745566,4977.118938745566
+Household,Set Sapu Pengki Sekop Sampah Lipat Kombinasi Sapum Broom Set D63 - Putih D65,Kota Tangerang,148000,4.9,4696,3106.5,2306.491262985967,2389.508737014033
+Household,COOGER Sikat toilet bisa dipasang di dinding - Sikat Pembersih Toilet,Kota Bekasi,79000,4.9,898,3106.5,2960.773500360628,2062.773500360628
+Household,MIISOO Kotak Masker/Tempat Masker Plastik/Kotak Masker Karakter - KOTAK POLOS,Kota Tangerang,8900,4.4,1382,3106.5,4481.309212004974,3099.309212004974
+Household,6 in 1 Traveling Bag in Bag Organizer (1 set isi 6 pcs organizer) - Maroon,Jakarta Utara,30500,4.7,2800,3106.5,3605.3526121825435,805.3526121825435
+Household,Pantone Bantal Kesehatan Charcoal Memory Foam Cool Gel / Kepala /Leher,Jakarta Utara,599000,4.7,175,3106.5,1102.7312288460355,927.7312288460355
+Books,Buku The Intelligent Investor (Edisi Revisi) . Benjamin Graham HC,Kab. Tangerang,195000,4.9,1723,3106.5,564.6882344600479,1158.3117655399521
+Books,I Want To Die But I Want To Eat Tteokpokki,Kab. Tangerang,99000,4.9,1565,3106.5,739.7025251292754,825.2974748707246
+Books,Gravity Falls: Journal 3,Jakarta Timur,315000,4.9,132,3106.5,466.4733216139067,334.4733216139067
+Books,buku k3 sistem manajemen keselamatan dan kesehatan kerja k3 soehatman,Kab. Bekasi,54000,4.7,66,3106.5,785.1053754151367,719.1053754151367
+Books,Bandarmology vs Teknikal,Kota Tangerang Selatan,64000,4.9,196,3106.5,880.0072627610524,684.0072627610524
+Books,PO - Menu MPASI 911,Jakarta Barat,199000,5.0,2001,3106.5,613.4550523563819,1387.5449476436181
+Books,PO - Menu MPASI 912,Jakarta Barat,199000,5.0,2001,3106.5,613.4550523563819,1387.5449476436181
+Books,Buku Mahir Online Trading Forex Dengan Meta Trader Trading Platform,Kota Tangerang,53200,4.9,668,3106.5,947.1947372324596,279.1947372324596
+Kitchen,Timbangan Digital 10kg Commercial Kitchen Scale Premium Quality - Silver,Jakarta Barat,95000,4.9,11900,3106.5,3678.6755513357166,8221.324448664283
+Kitchen,GM Bear Pisau Set Dapur Tebal isi 6 pcs 1138 - Pisat Set Dapur - Pisau Set 1140,Kab. Tangerang,409900,4.9,6394,3106.5,2056.4163309127257,4337.583669087275
+Kitchen,Goto Whale Pompa Galon Dispenser Air Minum Charge Usb Gallon Pump - Putih,Jakarta Barat,34900,4.9,15900,3106.5,5478.527123741879,10421.472876258122
+Kitchen,Dispenser Beras Tempat Wadah Penyimpanan Beras Rice Bucket E67/E79 - Biru-5kg,Kab. Tangerang,219000,4.9,3020,3106.5,2638.8255421254257,381.1744578745743
+Kitchen,Bagus Anti Bau Gel Lemari Es 180 gr,Jakarta Utara,37300,4.9,5216,3106.5,5335.517669811414,119.51766981141373
+Kitchen,VOOPOO PnP Mesh Replacement Coil for VINCI Kit (1pcs) Koil Vape Vapor - R2 1.0 PERPCS,Jakarta Pusat,35000,4.9,23700,3106.5,5472.296431813917,18227.703568186083
+Kitchen,CETAKAN KUE MARTABAK MINI LUMPUR SURGA TEFLON ANTI LENGKET,Jakarta Barat,101900,4.9,3897,3106.5,3577.4999712740687,319.5000287259313
+Kitchen,GM Bear Set Pisau Dapur isi 5pcs Hitam 1083-Pisau Set 5 Pcs,Kab. Tangerang,599000,4.7,15700,3106.5,1474.6077218753323,14225.392278124667
+Electronics,CIJI QC 3.0 Smart Charger Quick Charge 4 USB port - Puti,Kota Tangerang,77000,4.8,2453,3106.5,3028.229998704795,575.229998704795
+Electronics,DENPOO KOMPOR LISTRIK INDUKSI PUSH BUTTON LOWWATT DIC 200-1000,Jakarta Utara,429000,4.8,822,3106.5,1529.0353771292198,707.0353771292198
+Electronics,Galvee Smart Zigbee Door / Window Sensor Smart Home Wireless,Jakarta Pusat,315000,4.7,47,3106.5,1578.883243933941,1531.883243933941
+Electronics,Rechargeable Mini Wireless Keyboard For Android Tv Box mini i9,Jakarta Utara,56000,4.9,1186,3106.5,3763.843251942562,2577.843251942562
+Kids and Baby Fashion,"Jumper panjang bayi 0-2 tahun Baju bayi unisex import jumper lucu anak - MARUKO PINK, 59",Jakarta Barat,39900,4.9,2007,3106.5,2058.4418640528884,51.44186405288838
+Kids and Baby Fashion,"OVIKIDS - Jeans Anak Skinny 123/468/81012 Unisex (2-6/7Th) - Biru, 1",Kab. Bandung,40500,4.8,475,3106.5,1868.6158658091176,1393.6158658091176
+Kids and Baby Fashion,"OVIKIDS - Jeans Anak Skinny 123/468/81012 Unisex (2-6/7Th) - Biru, 2",Kab. Bandung,40500,4.8,475,3106.5,1868.6158658091176,1393.6158658091176
+Kids and Baby Fashion,"OVIKIDS - Jeans Anak Skinny 123/468/81012 Unisex (2-6/7Th) - Biru, 5",Kab. Bandung,40500,4.8,475,3106.5,1868.6158658091176,1393.6158658091176
+Muslim Fashion,Konektor Masker Hijab Kristal Premium Hijaberlin - Midnight,Kota Depok,21900,4.9,804,3106.5,7073.90358706426,6269.90358706426
+Muslim Fashion,"Konektor Masker Hijab Polos, Renda Mutiara, Elastis - Putih",Jakarta Timur,5500,5.0,3825,3106.5,13418.557790443518,9593.557790443518
+Muslim Fashion,Masker Hijab 3 ply | Masker Headloop Kain Polos Warna Pastel model Evo - Kubus,Kota Cimahi,15000,4.9,11100,3106.5,8222.78208805616,2877.2179119438406
+Men's Fashion,Emrys Simple Ring Deception Real Titanium Anti Karat Cincin Titanium P - 6,Bandung,85000,4.9,373,3106.5,2361.597657685435,1988.597657685435
+Men's Fashion,"Kaos Polos Soft Cotton Zelus Apparel Tanpa Jahit Samping (PART 2) - IRISH GREEN, S",Jakarta Barat,70000,4.9,1179,3106.5,2551.22772507707,1372.2277250770699
+Men's Fashion,BUBM Tas Dokumen Organizer Bag HYB - Abu-abu,Jakarta Utara,145000,4.9,309,3106.5,1909.5410214468905,1600.5410214468905
+Men's Fashion,"Piyama Pria Baju Tidur Pria Piyama Cowok Dewasa Baju Tidur Cowok - PR-475, L",Kota Tangerang Selatan,90000,4.9,1552,3106.5,2308.5045211301976,756.5045211301976
+Men's Fashion,"Polos - Classic Pajamas / Set Piyama Lengan Panjang Pria Dewasa Katun - Oregano, XL muat +-90 kg",Jakarta Barat,154000,4.9,372,3106.5,1864.335014973272,1492.335014973272
+Men's Fashion,"SEPATU PDL TNI AD | PDL TNI | PDL POLRI | PDL SECURITY - Hitam, 39",Kab. Malang,155000,4.8,921,3106.5,1698.1020421098488,777.1020421098488
+Women's Fashion,"PVN Kara Sepatu Sneakers Wanita Sport Shoes Candy Pink White Blue 372 - Candy, 42",Jakarta Pusat,499900,4.9,1674,3106.5,1396.5493633004733,277.45063669952674
+Women's Fashion,"PVN Kara Sepatu Sneakers Wanita Sport Shoes Candy Pink White Blue 372 - Candy, 45",Jakarta Pusat,499900,4.9,1674,3106.5,1396.5493633004733,277.45063669952674
+Movies and Music,SOUNDTECH 2.1 USB Condenser Microphone Cardioid and Omnidirect for PC,Jakarta Utara,900000,4.9,665,3106.5,1072.7357014418174,407.73570144181735
+Movies and Music,Joyo JCP-01 Capo Gitar Akustik dan Elektrik - Cokelat Kayu,Kota Tangerang Selatan,44999,4.9,2758,3106.5,3532.8689396810523,774.8689396810523
+Gaming,Nintendo Switch Console CFW 256GB Bonus Full Game - 256GB,Jakarta Pusat,6800000,5.0,862,3106.5,239.46785862114143,622.5321413788586
+Gaming,Nintendo Switch Premium Game Card Tempat Catride Kaset 12 Slot Card - 1,Jakarta Utara,89000,5.0,87,3106.5,1347.5742351496472,1260.5742351496472
+Gaming,PS2 HDD 120GB FAT Sony Asli Full Games + 2 Stik - MESIN AJA,Jakarta Barat,427000,4.8,462,3106.5,601.8695864812476,139.86958648124755
+Gaming,Kipas Pendingin Hp Gaming Fun Cooler Cooling Pad KH01 NEW,Jakarta Pusat,17000,4.9,271,3106.5,2377.66347148823,2106.66347148823
+Gaming,FIFA 22 PC ORIGINAL ORIGIN + Last Update - Origin 39GB,Kota Bekasi,150000,5.0,1009,3106.5,1094.7921745469118,85.79217454691184
+Gaming,Dobe Storage Case for Nintendo Switch Lite TNS 19091 / Pouch Lite,Jakarta Selatan,89000,5.0,998,3106.5,1347.5742351496472,349.57423514964717
+Gaming,Microsoft Flight Simulator 2020 Premium Deluxe PC Original - DVD-DL120GB,Bandung,50000,5.0,239,3106.5,1695.1041884841293,1456.1041884841293
+Gaming,Nintendo Switch Zelda BOTW Breath of The Wild,Jakarta Selatan,599000,5.0,449,3106.5,630.8424027195218,181.84240271952183
+Mother and Baby,"merries S , M , L , XL - L37",Kota Semarang,52500,5.0,7929,3106.5,5528.633416449271,2400.366583550729
+Camera,Brica B-Steady PRO - BSteady PRO - Gimbal 3-Axis Stabilizer - PAKET STANDAR,Jakarta Pusat,1055000,4.9,2006,3106.5,874.7145268438115,1131.2854731561883
+Camera,Microphone Boya BY MM1 CardioId Shotgun mic DSLR / Handphone - MM5,Jakarta Barat,245000,4.9,4652,3106.5,1563.9685692241542,3088.031430775846
+Camera,Alas Foto 3D Midio Motif Cement Background Foto 3D Ukuran 53x100cm,Jakarta Barat,35000,4.9,8510,3106.5,3391.762864517009,5118.237135482991
+Camera,Tripod weifeng 3120A bisa untuk hp dan kamera - 3110,Kota Tangerang Selatan,31160,4.7,2090,3106.5,2962.35205503869,872.3520550386902
+Camera,Tripod weifeng 3120A bisa untuk hp dan kamera - 3112,Kota Tangerang Selatan,31160,4.7,2090,3106.5,2962.35205503869,872.3520550386902
+Camera,MAMEN MIC-07 Pro Mini Shotgun Mic Microphone for Camera & Smartphone - - Hitam,Jakarta Pusat,640000,4.8,298,3106.5,974.5767183894467,676.5767183894467
+Camera,Tripod Mini - Tripod Mini Simple - Tripod Mini - Tripod Free Holder - Hitam,Jakarta Utara,25000,4.6,8134,3106.5,2952.93090267189,5181.06909732811
+Beauty,Jedai Jepit Rambut 5 Cm Ufa Thailand 2 warna 6 pcs - PAKET 22,Jakarta Barat,25000,4.9,5043,3106.5,6118.037496808329,1075.0374968083288
+Household,Bantal Tidur | The Luxe Pillow Dacron - random,Kota Tangerang,115000,4.8,31338,3106.5,2328.635917942133,29009.364082057866
+Household,KANTONG PLASTIK SAMPAH UKURAN 60x100 & 90x120 cm - 60x100,Jakarta Utara,7800,4.9,76553,3106.5,7435.704950407724,69117.29504959227
+Household,Alat PEL Lantai Otomatis SAMONO Clear Mop Alat Pel Praktis SCM002,Jakarta Barat,55000,4.9,4082,3106.5,3419.4785408471407,662.5214591528593
+Household,Set Sapu Pengki Sekop Sampah Lipat Kombinasi Sapum Broom Set D63 - Putih D63,Kota Tangerang,148000,4.9,4696,3106.5,2306.491262985967,2389.508737014033
+Household,Travel Organizer - Kantong Plastik Pouch Zipper Bag Transparan Tebal - 18 x 20,Jakarta Barat,825,4.9,50011,3106.5,18160.666687262466,31850.333312737534
+Household,Tineco Deodorizing and Cleaning Solution Cairan Pel Pembersih Lantai,Kota Tangerang,219000,5.0,4069,3106.5,2161.157092433382,1907.8429075666181
