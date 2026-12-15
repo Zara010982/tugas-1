@@ -1,49 +1,64 @@
-# Analisis E-Commerce Indonesia
+Final Project Big Data – Kelompok 3
 
-## Analisis Hubungan Harga, Rating Pelanggan, dan Kategori Produk terhadap Performa Penjualan Produk pada E-Commerce di Indonesia
+Judul Penelitian
 
-### Deskripsi Proyek
+Analisis Hubungan Harga, Rating Pelanggan, dan Kategori Produk terhadap Performa Penjualan Produk pada Platform Tokopedia di Indonesia.
 
-Proyek ini bertujuan untuk menganalisis hubungan antara harga produk, rating pelanggan, dan kategori produk terhadap performa penjualan produk pada e-commerce di Indonesia.
+Anggota Kelompok
 
-## Dataset
+- Azzahra Nur Salsabila (2410631250045)
+- Tantia Rahma Wijaya (2410631250111)
 
-Dataset yang digunakan adalah Product Reviews Dataset for Emotions Classification Tasks – Indonesian (PRDECT-ID).
+Deskripsi Proyek
 
-Sumber Dataset:
-https://data.mendeley.com/datasets/574v66hf2v/1
+Proyek ini bertujuan untuk menganalisis hubungan harga, rating pelanggan, dan kategori produk terhadap performa penjualan menggunakan dataset PRDECT-ID. Tahapan penelitian meliputi pembersihan data, Exploratory Data Analysis (EDA), pemodelan Ridge Regression, evaluasi model, dan penyusunan artikel ilmiah.
 
-DOI:
-10.17632/574v66hf2v.1
+Sumber Dataset
 
-Lisensi Dataset:
-Creative Commons Attribution 4.0 International (CC BY 4.0).
+- Dataset: PRDECT-ID
+- Sumber: https://data.mendeley.com/datasets/574v66hf2v/1
+- DOI: 10.17632/574v66hf2v.1
+- Lisensi dataset: CC BY 4.0
 
-## Variabel Analisis
+Struktur Repository
 
-### Variabel Independen
+- data/: Dataset penelitian.
+- src/: Kode Python.
+- notebooks/: Notebook analisis.
+- tables/: Tabel hasil pengolahan data.
+- figures/: Visualisasi hasil analisis.
+- results/: Hasil evaluasi model.
+- docs/: Dokumentasi proyek.
+- article/: Artikel jurnal final.
+- output/: Laporan dan presentasi.
+- requirements.txt: Dependensi Python.
 
-- Price
-- Rating
-- Category
+Cara Menjalankan Proyek
 
-### Variabel Target
+1. Download repository.
+2. Masukkan PRDECT-ID Dataset.csv ke folder data/raw/.
+3. Instal dependensi dengan perintah "python -m pip install -r requirements.txt".
+4. Jalankan analisis dengan perintah "python src/pipeline.py".
+5. Periksa hasil pada folder tables, figures, dan results.
 
-- Number Sold
+Hasil Penelitian
 
-## Struktur Repository
+Penelitian menggunakan 5.400 ulasan yang menghasilkan 1.356 snapshot produk dari 29 kategori.
 
-- data/ : Dokumentasi dan informasi dataset
-- notebooks/ : Notebook analisis data
-- src/ : Source code preprocessing dan analisis
-- results/ : Hasil visualisasi dan analisis
-- docs/ : Dokumen proposal proyek
+Hasil evaluasi Ridge Regression:
 
-## Anggota Kelompok
+- MAE: 5.236,79
+- RMSE: 13.272,16
+- R²: 0,1134
 
-- Azzahra Nur Salsabila – 2410631250045
-- Tantia Rahma Wijaya – 2410631250111
+Model Ridge memberikan hasil prediksi yang lebih baik dibandingkan baseline, meskipun kemampuan prediksinya masih terbatas.
 
-## Lisensi Proyek
+Tahapan Release
 
-Repository ini menggunakan MIT License.
+- tugas-2: Kualitas data dan EDA.
+- tugas-3: Pemodelan, evaluasi, dan penilaian risiko.
+- final: Artikel ilmiah dan dokumentasi akhir proyek.
+
+Status Reproduksibilitas
+
+Pemeriksaan awal reproduksibilitas dilakukan oleh Tantia Rahma Wijaya menggunakan Visual Studio Code dengan Python versi 3.13.0. Hasil pemeriksaan file analisis menunjukkan kesesuaian jumlah data dan metrik evaluasi dengan hasil sebelumnya. Dokumentasi pemeriksaan tersedia pada folder "docs/bukti_uji/". Verifikasi eksekusi ulang pipeline secara menyeluruh masih perlu dilengkapi.
